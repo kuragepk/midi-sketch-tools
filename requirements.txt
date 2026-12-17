@@ -1,0 +1,5 @@
+numpy
+scipy
+soundfile
+librosa
+pretty_midi
